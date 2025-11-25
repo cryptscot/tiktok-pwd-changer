@@ -1,6 +1,6 @@
 # TikTok Password Changer - Simple Guide
 
-**Copyright (c) 2024 @sscoott**
+**Copyright (c) 2025 @sscoott**
 
 ⚠️ **LEGAL USE ONLY** - This tool is for educational purposes. Only use on accounts you own or are authorized to access.
 
